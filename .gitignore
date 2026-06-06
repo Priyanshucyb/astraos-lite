@@ -1,0 +1,10 @@
+.env
+.venv/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+**/data/chroma/
+**/data/memory.json
+**/uploads/*
+!.gitkeep
